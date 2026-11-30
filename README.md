@@ -1,4 +1,4 @@
-# MONIKA_25BTRAD067_Python
+# MUKTHA_25BTRAD069_Python
 
 Python lab exercises, problem-solving assignments, mini projects, and the Hospital Appointment Management System.
 
@@ -11,7 +11,7 @@ Python lab exercises, problem-solving assignments, mini projects, and the Hospit
 ## Open in Visual Studio Code
 
 1. Extract or clone this repository.
-2. Open the `MONIKA_25BTRAD067_Python` folder in Visual Studio Code.
+2. Open the `MUKTHA_25BTRAD069_Python` folder in Visual Studio Code.
 3. Open the required `.py` file.
 4. Select a Python interpreter using **Python: Select Interpreter**.
 5. Run the file in the integrated terminal. Programs that use `input()` must be run in the terminal, not the Output panel.
@@ -20,7 +20,7 @@ Python lab exercises, problem-solving assignments, mini projects, and the Hospit
 
 Open the project folder:
 
-`25BTRAD067_Experiential Learning Activity/Hospital_Appointment_Management_System/`
+`25BTRAD069_Experiential Learning Activity/Hospital_Appointment_Management_System/`
 
 Create and activate a virtual environment, then install dependencies:
 
